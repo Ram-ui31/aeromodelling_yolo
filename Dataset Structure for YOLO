@@ -1,0 +1,7 @@
+/datasets/LLVIP
+  /images
+    /train (Visible & Infrared pairs)
+    /val
+  /labels
+    /train (Standardized YOLO .txt)
+    /val
